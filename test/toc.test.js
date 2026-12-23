@@ -11,3 +11,8 @@ test('toc nests headings by depth', () => {
   assert.equal(toc('# Title\n\ntext\n\n## Install\n### From npm\n## Use'),
     '- [Title](#title)\n  - [Install](#install)\n    - [From npm](#from-npm)\n  - [Use](#use)');
 });
+
+test('toc skips headings inside fenced code blocks', () => {
+  assert.equal(toc('# Install\n```sh\n# install deps\nnpm i\n```\n~~~\n## not this\n~~~\n## Use'),
+    '- [Install](#install)\n  - [Use](#use)');
+});
