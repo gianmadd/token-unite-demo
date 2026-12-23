@@ -1,0 +1,9 @@
+{
+  "name": "md-toc",
+  "version": "0.1.0",
+  "description": "Build a table of contents from the headings of a Markdown file.",
+  "type": "module",
+  "bin": { "md-toc": "src/cli.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}

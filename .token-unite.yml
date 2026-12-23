@@ -1,0 +1,2 @@
+pitch: Build a table of contents from the headings of a Markdown file.
+rules: One change per pull request. Add a test for it and keep `npm test` passing.
